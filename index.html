@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT-APP</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+</head>
+
+<body>
+
+    <div class="container mt-4">
+
+        <div class="row">
+
+            <!-- FORMULAIRE -->
+            <div class="col-md-4">
+
+                <div class="card">
+
+                    <div class="card-header">
+                        <h2>AJOUT-CONTACT</h2>
+                    </div>
+
+                    <div class="card-body">
+
+                        <form id="contact-form">
+
+                            <input type="hidden" id="id">
+
+                            <div class="form-group mb-3">
+                                <label for="prenom">Prenom</label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="prenom"
+                                    name="prenom">
+                            </div>
+
+                            <div class="form-group mb-3">
+                                <label for="nom">Nom</label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="nom"
+                                    name="nom">
+                            </div>
+
+                            <div class="form-group mb-3">
+                                <label for="telephone">Telephone</label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="telephone"
+                                    name="telephone">
+                            </div>
+
+                            <div class="mt-3">
+
+                                <button
+                                    type="button"
+                                    class="btn btn-success btn-sm"
+                                    id="btn-ajout">
+
+                                    Ajouter
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- LISTE -->
+            <div class="col-md-8">
+
+                <h2>Liste des contacts</h2>
+
+
+                <!-- RECHERCHE + NAVIGATION -->
+                <div class="d-flex justify-content-between align-items-center mb-3 gap-3">
+
+                    <input
+                        type="text"
+                        id="recherche"
+                        class="form-control"
+                        placeholder="Rechercher un contact...">
+
+
+                    <div class="d-flex gap-2">
+
+                        <button
+                            class="btn btn-primary"
+                            id="precedent">
+
+                            <
+                        </button>
+
+                        <button
+                            class="btn btn-primary"
+                            id="suivant">
+
+                            >
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- NUMERO DE PAGE -->
+                <h5 id="page"></h5>
+
+
+                <!-- TABLEAU -->
+                <table class="table table-bordered table-hover">
+
+                    <thead class="table-dark">
+
+                        <tr>
+                            <th>#</th>
+                            <th>Prenom</th>
+                            <th>Nom</th>
+                            <th>Telephone</th>
+                            <th>Action</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
